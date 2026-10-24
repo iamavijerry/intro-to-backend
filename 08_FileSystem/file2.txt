@@ -1,0 +1,1 @@
+hello, ye async code se banaya hai. simple fs.writeFile likha hai

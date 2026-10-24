@@ -1,0 +1,7 @@
+hello, ye async code se banaya hai. simple fs.writeFile likha hai. 
+  fs.writeFile('asyncCallback.txt', 'hello, ye async code se banaya hai. simple fs.writeFile likha hai', (err) => {
+  if(err) console.log(err);
+  else console.log("File Created")
+});
+
+console.log("last Line of code.");
